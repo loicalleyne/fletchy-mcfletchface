@@ -19,17 +19,18 @@
 
 Apache Arrow and ADBC have gotten so popular that the namespace is starting to look like a crowded quiver — everyone's reaching for `arrow-something` and coming back with someone else's project. There are only so many ways to spell "go-arrow-flight-sql-client" before GitHub starts filing noise complaints.
 
-**fletchy-mcfletchface** solves this critical infrastructure problem by tapping into 30+ languages' worth of arrow, archery, and bow terminology. Why fight over `arrow-db` when you could be **SagittaVelox**, **tir-bodkin**, or **kyudo_pteron**? Your project name should fly as fast as your columnar data.
+**fletchy-mcfletchface** solves this critical infrastructure problem by tapping into 28 languages' worth of arrow, archery, and bow terminology. Why fight over `arrow-db` when you could be **SagittaVelox**, **tir-bodkin**, or **kyudo_pteron**? Your project name should fly as fast as your columnar data.
 
 ---
 
-**fletchy-mcfletchface** generates creative project names by combining arrow, archery, and bow-related words from **30+ languages** — including English, French, Spanish, Italian, Japanese (romaji), Latin, Greek, Arabic, Sanskrit, Turkish, Korean, Chinese, and many more.
+**fletchy-mcfletchface** generates creative project names by combining arrow, archery, and bow-related words from **28 languages across 13 language families** — including English, French, Spanish, Italian, Portuguese, Japanese (romaji), Latin, Greek, Arabic, Sanskrit, Turkish, Korean, Chinese, and many more.
 
-It features an **interactive Bubble Tea TUI** for browsing and copying names, plus a **non-interactive CLI** mode for scripting and piping.
+It features an **interactive Bubble Tea TUI** for browsing and copying names, plus a **non-interactive CLI** mode for scripting and piping. A **language affinity** system lets you bias name generation towards combining words from the same language or language family for more cohesive results.
 
 ## Features
 
-- 🌍 **310+ multilingual words** across 4 categories: arrow synonyms, arrow parts, archery terms, and modifiers
+- 🌍 **610+ multilingual words** across 4 categories and 28 languages, organized into 13 language families
+- 🗣️ **Language affinity** — bias word selection toward the same language or family for cohesive names (e.g. all Welsh, all Romance)
 - 🎨 **4 case styles**: `kebab-case`, `PascalCase`, `snake_case`, `camelCase`
 - 🖥️ **Interactive TUI** with [Bubble Tea](https://github.com/charmbracelet/bubbletea) v2 — form-based config, navigable results, clipboard copy
 - 📋 **Clipboard support** — press `enter` to copy a name (OSC52)
@@ -63,7 +64,7 @@ Simply run with no arguments to launch the interactive interface:
 
 The TUI will guide you through:
 
-1. **Configure** — set word count, max length, case style, and number of names
+1. **Configure** — set word count, max length, case style, language affinity, and number of names
 2. **Browse** — navigate the generated names with arrow keys
 3. **Copy** — press `enter` to copy a name to your clipboard
 4. **Regenerate** — press `r` for a fresh batch
@@ -94,6 +95,12 @@ Use the `-I` flag or pipe stdout:
 
 # Short names in snake_case (max 15 chars)
 ./fletchy -I -c snake -l 15 -n 20
+
+# Maximum affinity — words from the same language
+./fletchy -I -w 3 -a 1.0 -c snake -n 10
+
+# Fully random word mixing (no language preference)
+./fletchy -I -a 0 -n 10
 ```
 
 ### Flags
@@ -105,44 +112,71 @@ Use the `-I` flag or pipe stdout:
 | `-l` | `0` | Maximum name length including separators (0 = no limit) |
 | `-c` | `kebab` | Case style: `kebab`, `pascal`, `snake`, `camel` |
 | `-n` | `10` | Number of names to generate (1–50) |
+| `-a` | `0.75` | Language affinity 0.0–1.0 (0 = fully random, 1 = same language/family) |
 
 ## Example Output
 
 ```
+# Default (affinity 0.75) — words tend to cluster by language/family
 $ ./fletchy -I -w 2 -c kebab -n 10
-swift-sagitta
-bodkin-velos
-kyudo-fleche
-deft-hwasal
-pteron-arciere
-golden-tsuru
-vif-longbow
-strela-keen
-tir-fletching
-pana-audax
+tivra-tikshna
+schutter-pijl
+trwm-cyflym
+occu-yay
+flecha-veloz
+freccia-arciere
+pfeil-schnell
+strzala-luk
+carquois-fleche
+vif-empennage
 
-$ ./fletchy -I -w 3 -c pascal -n 5
-SteelBodkinKyudo
-FierceVelosFaretra
-SwiftSagittaFletch
-KeenPfeilToxon
-BraveYajiRiCarquois
+# Maximum affinity — words from the same language
+$ ./fletchy -I -w 3 -a 1.0 -c snake -n 5
+saeth_saethyddiaeth_cyflym
+jiantou_biaodi_fei
+seta_arqueiro_alvo
+flecha_carcaj_veloz
+freccia_faretra_ardito
+
+# No affinity — fully random multilingual mixing
+$ ./fletchy -I -w 2 -a 0 -c pascal -n 5
+SwiftSagitta
+BodkinVelos
+KyudoFleche
+DeftHwasal
+PteronArciere
 ```
 
 ## Word List
 
-The embedded word list ([wordlist/words.toml](wordlist/words.toml)) contains **310+ unique terms** organized into four categories:
+The embedded word list ([wordlist/words.toml](wordlist/words.toml)) contains **610+ unique terms** across **28 languages** and **13 language families**, organized into four categories:
 
 | Category | Examples | Description |
 |----------|----------|-------------|
-| **synonyms** | arrow, flèche, saeta, ya, sagitta, freccia, pfeil, strela, mshale | Words meaning "arrow" in 30+ languages |
+| **synonyms** | arrow, flèche, saeta, ya, sagitta, freccia, pfeil, strela, mshale | Words meaning "arrow" across many languages |
 | **parts** | nock, fletching, vane, broadhead, bodkin, empennage, yajiri, cuspis | Physical components of arrows and bows |
 | **archery** | quiver, archer, kyūdō, toxophilite, carquois, sagittarius, gungdo | Archery equipment, roles, actions, and traditions |
 | **modifiers** | swift, keen, velox, schnell, hayai, tivra, fierce, golden, silent | Adjectives across many languages |
 
-### Languages Represented
+### Languages & Families
 
-English, French, Spanish, Italian, Portuguese, German, Dutch, Swedish, Norwegian, Danish, Finnish, Latin, Greek, Japanese, Korean, Chinese, Hindi, Sanskrit, Arabic, Turkish, Persian, Russian, Polish, Czech, Irish, Welsh, Scottish Gaelic, Swahili, Hawaiian, Māori
+The TOML word list is structured by `[category.language]` with a `[families]` section mapping each language to its family. This structure powers the **language affinity** feature.
+
+| Family | Languages |
+|--------|-----------|
+| **Germanic** | English, German, Dutch, Swedish, Norwegian, Danish |
+| **Romance** | French, Spanish, Italian, Portuguese, Latin |
+| **Slavic** | Russian, Polish, Czech |
+| **Celtic** | Irish, Welsh, Scottish Gaelic |
+| **Hellenic** | Greek |
+| **East Asian** | Japanese, Korean, Chinese |
+| **Indic** | Hindi, Sanskrit |
+| **Semitic** | Arabic |
+| **Turkic** | Turkish |
+| **Iranic** | Persian |
+| **Finnic** | Finnish |
+| **Polynesian** | Hawaiian, Māori |
+| **Bantu** | Swahili |
 
 ## Project Structure
 
@@ -151,15 +185,16 @@ fletchy-mcfletchface/
 ├── cmd/main.go              # CLI entry point + TTY detection
 ├── generator/
 │   ├── casing.go            # Case style transforms
-│   ├── generator.go         # PCG-seeded name composition engine
-│   └── options.go           # Options, defaults, constants
+│   ├── generator.go         # PCG-seeded engine with language affinity
+│   └── options.go           # Options, defaults, affinity presets
 ├── internal/tui/
 │   ├── model.go             # Bubble Tea v2 model (form → results)
 │   ├── styles.go            # Lipgloss v2 arrow-green theme
 │   └── tui.go               # TUI runner + helpers
 ├── wordlist/
-│   ├── words.toml           # 310+ embedded multilingual terms
-│   └── wordlist.go          # Embed + TOML loader
+│   ├── words.toml           # 610+ language-tagged multilingual terms
+│   └── wordlist.go          # Embed + TOML loader, TaggedWord type
+├── Makefile                 # Build, install, test, lint targets
 └── go.mod
 ```
 
@@ -171,11 +206,26 @@ fletchy-mcfletchface/
 - [BurntSushi/toml](https://github.com/BurntSushi/toml) — TOML parser
 - [golang.org/x/term](https://pkg.go.dev/golang.org/x/term) — TTY detection
 
+## Language Affinity
+
+The `-a` flag (or the TUI preset selector) controls how strongly the generator prefers combining words from the same language or language family:
+
+| Value | Behaviour |
+|-------|-----------|
+| `0.0` | Fully random — any word can follow any word |
+| `0.25` | Slight preference for same language/family |
+| `0.5` | Balanced mix of related and random words |
+| `0.75` | Strong preference — names mostly from the same language or family *(default)* |
+| `1.0` | Maximum — always picks from the same language first, then same family |
+
+The affinity algorithm picks the first word at random, then for each subsequent word rolls against the affinity probability to decide whether to draw from the same language, the same family, or the full pool.
+
 ## Contributing
 
 Contributions welcome! Some ideas:
 
-- 🌍 **Add more words** — edit [wordlist/words.toml](wordlist/words.toml) and submit a PR
+- 🌍 **Add more words** — edit [wordlist/words.toml](wordlist/words.toml) under the appropriate `[category.language]` table
+- 🗺️ **Add a new language** — add entries to the relevant categories and register the language in the `[families]` section
 - 🏷️ **New case styles** — add transforms in [generator/casing.go](generator/casing.go)
 - 🎯 **Category filtering** — the engine supports it, the TUI just needs the UI wired up
 
