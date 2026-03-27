@@ -1,0 +1,367 @@
+# fletchy-mcfletchface word list
+# Multilingual arrow/archery terms for project name generation
+# 600+ unique terms across 4 categories and 30+ languages
+# Words are keyed by language for language-affinity generation
+
+[families]
+germanic = ["english", "german", "dutch", "scandinavian"]
+romance = ["french", "spanish", "italian", "portuguese", "latin"]
+slavic = ["russian", "polish", "czech"]
+celtic = ["irish", "welsh", "scottish"]
+hellenic = ["greek"]
+east_asian = ["japanese", "korean", "chinese"]
+indic = ["hindi", "sanskrit"]
+semitic = ["arabic"]
+turkic = ["turkish"]
+iranic = ["persian"]
+finnic = ["finnish"]
+polynesian = ["hawaiian", "maori"]
+bantu = ["swahili"]
+
+# ════════════════════════════════════════════════════════════
+# SYNONYMS — words meaning "arrow" or close equivalents
+# ════════════════════════════════════════════════════════════
+
+[synonyms.english]
+words = ["arrow", "bolt", "dart", "shaft", "missile", "projectile", "streal", "quarrel", "flechette"]
+
+[synonyms.french]
+words = ["fleche", "trait", "carreau"]
+
+[synonyms.spanish]
+words = ["flecha", "saeta", "dardo", "virote", "proyectil", "misil", "astil"]
+
+[synonyms.italian]
+words = ["freccia", "strale"]
+
+[synonyms.portuguese]
+words = ["seta"]
+
+[synonyms.german]
+words = ["pfeil", "bolzen", "geschoss", "wurfpfeil"]
+
+[synonyms.dutch]
+words = ["pijl", "schicht"]
+
+[synonyms.scandinavian]
+words = ["pil"]
+
+[synonyms.finnish]
+words = ["nuoli"]
+
+[synonyms.latin]
+words = ["sagitta", "telum", "jaculum", "spiculum", "quadrellus", "hasta", "iaculum"]
+
+[synonyms.greek]
+words = ["velos", "saita", "ios", "toxeuma", "oistos"]
+
+[synonyms.japanese]
+words = ["ya"]
+
+[synonyms.korean]
+words = ["hwasal", "sal"]
+
+[synonyms.chinese]
+words = ["jian", "jiantou"]
+
+[synonyms.hindi]
+words = ["tir", "baan"]
+
+[synonyms.sanskrit]
+words = ["ishu", "bana", "shara"]
+
+[synonyms.arabic]
+words = ["sahm", "nabl"]
+
+[synonyms.turkish]
+words = ["ok"]
+
+[synonyms.persian]
+words = ["peykaan"]
+
+[synonyms.russian]
+words = ["strela"]
+
+[synonyms.polish]
+words = ["strzala"]
+
+[synonyms.czech]
+words = ["sip"]
+
+[synonyms.irish]
+words = ["saighead"]
+
+[synonyms.welsh]
+words = ["saeth"]
+
+[synonyms.scottish]
+words = ["gath"]
+
+[synonyms.swahili]
+words = ["mshale"]
+
+[synonyms.hawaiian]
+words = ["pua", "puapana"]
+
+[synonyms.maori]
+words = ["kopere", "pere"]
+
+# ════════════════════════════════════════════════════════════
+# PARTS — physical components of arrows and bows
+# ════════════════════════════════════════════════════════════
+
+[parts.english]
+words = [
+  "nock", "fletching", "fletch", "vane", "feather", "spine", "point", "tip",
+  "pile", "broadhead", "bodkin", "arrowhead", "insert", "cresting", "footing",
+  "tang", "socket", "ferrule", "barb", "wrap", "hen", "quill",
+  "helical", "parabolic", "shield", "blunt", "judo", "field", "target",
+  "limb", "riser", "grip", "belly", "back", "cam", "serving", "loop",
+  "string", "rest", "shelf", "notch", "sinew",
+]
+
+[parts.french]
+words = [
+  "encoche", "empennage", "pointe", "plume", "ailette", "ardillon", "corde",
+  "branche", "poignee", "ventre", "boucle", "douille", "virole", "soie",
+  "bouclier", "tendon",
+]
+
+[parts.spanish]
+words = [
+  "pluma", "paleta", "punta", "barba", "cuerda", "pala", "empunadura",
+  "muesca", "espiga", "escudo", "virola", "culatin", "emplumado", "inserto",
+  "vientre", "bucle",
+]
+
+[parts.german]
+words = [
+  "nocke", "befiederung", "schaft", "spitze", "feder", "fahne", "widerhaken",
+  "sehne", "wurfarm", "griff", "kerbe", "schild", "federkiel", "schlaufe",
+  "hulse", "zwinge", "stumpf", "bauch", "einsatz",
+]
+
+[parts.japanese]
+words = ["hazu", "hane", "yajiri", "tsuru"]
+
+[parts.latin]
+words = [
+  "cuspis", "calamus", "pinnae", "penna", "pinna", "hamus", "nervus",
+  "brachium", "manubrium", "ansa", "scutum", "obtusus", "venter", "crena",
+  "spina", "scopus",
+]
+
+[parts.greek]
+words = ["pteron", "akis"]
+
+[parts.turkish]
+words = ["siyah"]
+
+# ════════════════════════════════════════════════════════════
+# ARCHERY — equipment, roles, actions, traditions
+# ════════════════════════════════════════════════════════════
+
+[archery.english]
+words = [
+  "quiver", "bow", "longbow", "recurve", "crossbow", "compound", "flatbow",
+  "selfbow", "composite", "bracer", "tab", "clicker", "stabilizer", "sight",
+  "launcher", "armguard", "thumbring", "peep",
+  "archer", "bowman", "bowyer", "fletcher", "arrowsmith", "toxophilite",
+  "marksman", "sagittarius",
+  "draw", "release", "loose", "nocking", "aim", "shoot", "flight", "volley",
+  "cast", "anchor",
+  "bullseye", "butt", "clout", "mark", "gold", "robin", "end",
+]
+
+[archery.french]
+words = [
+  "arc", "carquois", "cible", "tireur", "arbalete", "archetier", "decoche",
+  "tirer", "vol", "volee", "mouche", "visee", "brassard", "allonge", "viseur",
+]
+
+[archery.spanish]
+words = [
+  "arco", "carcaj", "diana", "arquero", "ballesta", "flechero", "tirador",
+  "punteria", "disparar", "vuelo", "salva", "brazal", "mira", "tensado",
+  "suelta", "compuesto",
+]
+
+[archery.italian]
+words = ["faretra", "bersaglio", "arciere", "balestra"]
+
+[archery.portuguese]
+words = ["aljava", "alvo", "arqueiro"]
+
+[archery.german]
+words = [
+  "bogen", "kocher", "ziel", "schutze", "armbrust", "langbogen",
+  "bogenschutze", "bogenbauer", "scharfschutze", "auszug", "loslassen",
+  "zielen", "schiessen", "flug", "salve", "volltreffer", "visier", "armschutz",
+]
+
+[archery.dutch]
+words = ["boog", "koker", "doel", "schutter", "kruisboog"]
+
+[archery.scandinavian]
+words = ["bage", "koger", "bue", "kogger"]
+
+[archery.finnish]
+words = ["jousi", "jousimies"]
+
+[archery.latin]
+words = [
+  "arcus", "pharetra", "sagittarii", "arcuballista", "sagittifex", "arcuarius",
+  "tractus", "emissio", "mittere", "volatus", "brachiale", "visus",
+]
+
+[archery.greek]
+words = ["toxon", "toxotes", "pharethra"]
+
+[archery.japanese]
+words = ["ite", "mato", "kyudo", "kyujutsu", "yabusame", "yumi"]
+
+[archery.korean]
+words = ["hwal", "gungsu", "gwanyeok", "gungdo", "gakgung"]
+
+[archery.chinese]
+words = ["gong", "shejian", "biaodi"]
+
+[archery.hindi]
+words = ["dhanush", "tarkash", "nishana", "dhanurdhar"]
+
+[archery.sanskrit]
+words = ["dhanus", "tunira", "dhanurvidya"]
+
+[archery.arabic]
+words = ["qaws", "kinana", "rami", "hadaf", "rimaya"]
+
+[archery.turkish]
+words = ["yay", "okcu", "okluk", "hedef", "siper"]
+
+[archery.persian]
+words = ["kaman", "tirdan", "tirandaz", "kamangir"]
+
+[archery.russian]
+words = ["kolchan", "strelok", "mishen"]
+
+[archery.polish]
+words = ["kolczan", "lucznik", "cel", "kusza"]
+
+[archery.czech]
+words = ["toulec", "lucistnik", "kuse"]
+
+[archery.irish]
+words = ["bogha", "saighdear", "bolgan"]
+
+[archery.welsh]
+words = ["bwa", "saethwr", "cawell", "saethyddiaeth"]
+
+[archery.scottish]
+words = ["boghadair"]
+
+[archery.swahili]
+words = ["upinde", "mpiga", "shabaha"]
+
+[archery.hawaiian]
+words = ["pana", "kakaka"]
+
+# ════════════════════════════════════════════════════════════
+# MODIFIERS — adjectives and descriptors
+# ════════════════════════════════════════════════════════════
+
+[modifiers.english]
+words = [
+  "swift", "fast", "fleet", "flying", "soaring", "streaking", "whistling",
+  "whizzing", "speeding", "racing", "hurtling",
+  "true", "precise", "keen", "unerring", "accurate", "steady", "sure",
+  "aimed", "exact", "deft",
+  "sharp", "piercing", "deadly", "lethal", "barbed", "biting", "cutting",
+  "pointed", "wicked", "fierce", "savage",
+  "straight", "long", "narrow", "slender", "sleek", "slim", "tapered",
+  "arched", "curved",
+  "bright", "golden", "silver", "iron", "steel", "flaming", "fire", "blazing",
+  "silent", "hidden", "phantom", "shadow", "dark", "wild", "noble", "royal",
+  "ancient", "mighty", "bold", "brave",
+]
+
+[modifiers.french]
+words = [
+  "vite", "rapide", "vif", "droit", "aigu", "volant", "sifflant", "vrai",
+  "precis", "infaillible", "stable", "sur", "percant", "mortel", "feroce",
+  "sauvage", "etroit", "svelte", "lisse", "brillant", "dore", "argente",
+  "fer", "acier", "flamboyant", "feu", "silencieux", "cache", "fantome",
+  "sombre", "ancien", "puissant", "hardi", "vaillant", "agile",
+]
+
+[modifiers.spanish]
+words = [
+  "veloz", "agudo", "recto", "certero", "fugaz", "volante", "silbante",
+  "verdadero", "preciso", "infalible", "firme", "seguro", "penetrante",
+  "mortal", "letal", "feroz", "salvaje", "largo", "estrecho", "esbelto",
+  "pulido", "brillante", "dorado", "plateado", "hierro", "acero", "flamante",
+  "fuego", "silencioso", "oculto", "fantasma", "oscuro", "antiguo", "poderoso",
+  "audaz", "valiente", "ligero", "real",
+]
+
+[modifiers.italian]
+words = ["veloce", "acuto", "dritto", "fiero", "rapido"]
+
+[modifiers.german]
+words = [
+  "schnell", "scharf", "gerade", "treu", "kuhn", "fliegend", "genau",
+  "unfehlbar", "fest", "sicher", "grimmig", "lang", "schmal", "schlank",
+  "glatt", "hell", "silbern", "eisen", "stahl", "flammend", "feuer", "leise",
+  "verborgen", "geist", "dunkel", "edel", "koniglich", "uralt", "machtig",
+  "tapfer", "flink", "todlich",
+]
+
+[modifiers.latin]
+words = [
+  "velox", "acer", "rectus", "certus", "fortis", "audax", "ferox", "volans",
+  "sibilans", "verus", "pernix", "stabilis", "penetrans", "letalis", "ferus",
+  "longus", "angustus", "gracilis", "laevis", "clarus", "aureus", "argenteus",
+  "ferreus", "chalybs", "flammeus", "ignis", "silens", "occultus", "obscurus",
+  "nobilis", "regalis", "antiquus", "potens", "celer",
+]
+
+[modifiers.greek]
+words = ["tachys", "oxys", "euthys"]
+
+[modifiers.japanese]
+words = ["hayai", "surudoi", "tsuyoi", "massugu"]
+
+[modifiers.korean]
+words = ["ppareun", "nalkaroun", "gokkeun"]
+
+[modifiers.chinese]
+words = ["kuai", "zhi", "meng", "fei"]
+
+[modifiers.sanskrit]
+words = ["tivra", "druta", "tikshna", "ugra"]
+
+[modifiers.arabic]
+words = ["sari", "hadd", "sahib"]
+
+[modifiers.turkish]
+words = ["hizli", "keskin", "sivri"]
+
+[modifiers.persian]
+words = ["tond", "tiz"]
+
+[modifiers.russian]
+words = ["bystriy", "ostriy", "verniy", "tochniy"]
+
+[modifiers.irish]
+words = ["gasta", "gear", "direach", "tren"]
+
+[modifiers.welsh]
+words = ["cyflym", "miniog"]
+
+[modifiers.swahili]
+words = ["kali", "haraka"]
+
+[modifiers.finnish]
+words = ["nopea", "tereva"]
+
+[modifiers.hawaiian]
+words = ["mama", "oi"]
